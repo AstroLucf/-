@@ -1,0 +1,88 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* 温馨背景 - 奶油米白 */
+    --background: 40 50% 98%; /* Warm Cream */
+    --foreground: 25 10% 35%; /* Warm Dark Brown/Gray */
+
+    /* 纯白卡片，配合柔和阴影 */
+    --card: 0 0% 100%;
+    --card-foreground: 25 10% 35%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 25 10% 35%;
+
+    /* 暖橙色 - 活力与温暖 (Primary) */
+    --primary: 28 90% 65%; /* Soft Warm Orange */
+    --primary-foreground: 0 0% 100%;
+
+    /* 暖黄/卡其 - 稳重与家庭 (Secondary) */
+    --secondary: 42 70% 90%; /* Light Warm Yellow/Beige */
+    --secondary-foreground: 30 40% 40%; /* Brown Text */
+
+    --muted: 40 20% 94%;
+    --muted-foreground: 25 10% 55%;
+
+    --accent: 28 80% 95%; /* Very light orange tint */
+    --accent-foreground: 30 40% 40%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    /* 柔和边框 */
+    --border: 40 20% 90%; 
+    --input: 40 20% 90%;
+    --ring: 28 90% 65%;
+
+    /* 更大的圆角，显得亲切 */
+    --radius: 1rem;
+  }
+ 
+  .dark {
+    /* 即使是深色模式，也保持暖意 */
+    --background: 25 20% 15%; 
+    --foreground: 40 30% 90%;
+ 
+    --card: 25 20% 18%;
+    --card-foreground: 40 30% 90%;
+ 
+    --popover: 25 20% 18%;
+    --popover-foreground: 40 30% 90%;
+ 
+    --primary: 28 90% 65%;
+    --primary-foreground: 0 0% 100%;
+ 
+    --secondary: 25 20% 25%;
+    --secondary-foreground: 40 30% 90%;
+ 
+    --muted: 25 20% 25%;
+    --muted-foreground: 40 20% 70%;
+ 
+    --accent: 25 20% 25%;
+    --accent-foreground: 40 30% 90%;
+ 
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 40 30% 90%;
+ 
+    --border: 25 20% 25%;
+    --input: 25 20% 25%;
+    --ring: 28 90% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  
+  /* 添加自定义的柔和阴影类 */
+  .shadow-warm {
+    box-shadow: 0 10px 40px -10px rgba(251, 146, 60, 0.1), 0 4px 10px -5px rgba(0, 0, 0, 0.05);
+  }
+}
